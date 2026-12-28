@@ -8,7 +8,7 @@ SlashPlus is a bilingual, Chinese-first insertion menu for [Obsidian](https://ob
 
 The interface supports English and Simplified Chinese, while inserted examples and default property names keep their established text and structure for compatibility.
 
-![SlashPlus in a clean Obsidian demo vault](docs/images/slash-menu.png)
+![The slash menu with recent commands and the command entry](docs/images/slash-menu.png)
 
 ## Quick start
 
@@ -19,11 +19,61 @@ The interface supports English and Simplified Chinese, while inserted examples a
 
 New installations support line-start and after-space triggers. Upgrades keep an existing line-start-only preference; change it in **Settings → SlashPlus → Trigger only at the start of a line**. Use Live Preview or Reading view to see rendered diagrams, embeds and icons.
 
-## Lucide icons while typing
+## Features
+
+| Area | What you can insert or run |
+| --- | --- |
+| All commands | Currently available Obsidian and enabled community-plugin commands, fuzzy search, pins, recent commands and hotkey hints |
+| Writing | Headings 1–6, ordered and unordered lists, tasks, Markdown tables, quotes, dividers, links, code blocks, block math |
+| Text formatting | Bold, italic, underline (`<u></u>`), strikethrough, highlights, inline code, inline math, comments, tags; colored highlights need Obsidian 1.14.0+ |
+| Callouts | Preset Lucide icons, icon IDs with preview, and collapsible callouts |
+| Content and references | Core templates, date/time, foldable callouts, footnotes, dynamic search results, heading links, heading embeds, block links, block embeds |
+| Bases | Table, cards and list views; existing `.base` embeds; version-aware kanban |
+| Visual thinking | Canvas, Excalidraw drawing integration; Mermaid flowchart, mind map, Gantt, class, sequence, state, pie, bar, line, timeline and entity relationship diagrams |
+| Icons and emoji | Lucide `:name:` shortcode suggestions while typing, 2,537-icon Lucide finder with 45 category filters and style customizer, 1,858-emoji Emojiall finder, Reading view and Live Preview rendering |
+| Media and properties | Attachments, images, audio, video, PDF pages; text, list, number, checkbox, date, datetime and tag properties |
+| Note actions | Daily notes, recording commands, slides, slides template, extract text into a note, outline, local graph and bookmarks |
+| Optional integrations | Tasks, Dataview, Meta Bind, Maps, Templater, Tracker, Excalidraw and Kanban |
+
+## Commands: all commands, pins and recent history
+
+Try `/保存`, `/settings`, or `/scf` to find an available command. Choose **All commands** (or **全部命令** in Chinese) to open a dedicated picker that also accepts queries containing spaces. Results show the command source and assigned hotkey.
+
+Pin commands with the pin button. Up to six pinned or recent commands appear above the complete insertion menu, as in the screenshot at the top of this page. On first upgrade, SlashPlus inherits the core command palette's pins and recent history; subsequent changes stay in SlashPlus. Manage pins and recent-command visibility in its settings.
+
+The command list comes from Obsidian and the plugins you currently have enabled, so commands from other plugins (Copilot, for example) appear in the screenshot. SlashPlus only lists and runs them; it does not modify those plugins.
+
+For commands that operate on selected text, use **SlashPlus: Search all commands (keep selected text)** from the command palette. Cancelling a picker preserves the original text; unavailable commands preserve the query. The core Slash commands plugin may remain enabled. Its menu resumes when SlashPlus is disabled.
+
+## Writing and text formatting
+
+The **Writing** category offers plain text, headings 1–6, ordered and unordered lists, code blocks, quotes, dividers and links. The **Text formatting** submenu holds bold, italic, underline, strikethrough, highlights, inline code, inline math, comments and tags. Submenus are marked with a submenu arrow in the browse list, and their individual entries appear directly in search results.
+
+![The writing category and the text formatting submenu](docs/images/all-commands.png)
+
+## Callouts and their icons
+
+### Search finds them
+
+Type `/callout` or `/提示块`: the preset **Callout** insertion, **Foldable callout** under content and references, and Obsidian's own **Insert callout** command all appear together.
+
+![Searching callout matches insertions and the native command](docs/images/callout.png)
+
+### Give callouts a familiar icon
+
+Choose a preset or enter a Lucide icon ID. The picker adapts to window width and scrolls vertically when needed.
+
+![Responsive callout icon picker](docs/images/callout-icons.png)
+
+Custom icon mappings live in local plugin settings. Previously saved SVG icons still render and are sanitized: static shapes, gradients and internal references are kept; scripts, events, external resources and animation are removed. Icons render in Reading view, Live Preview and popout windows. Notes remain readable without SlashPlus, but custom icons may fall back to Obsidian's default.
+
+## Icons and emoji
 
 ### Type `:name:` to insert an icon
 
 Type a colon followed by letters, digits or hyphens at the end of plain text — for example `:car` — to open a popup list of matching Lucide icons. Each row shows an icon preview, its `:name:` shortcode and its Lucide categories. Press Enter to insert the shortcode and place the cursor after the closing colon, or use the arrow keys to choose another match and Escape to close the list.
+
+![Lucide suggestions opened by typing a car shortcode](docs/images/icon-suggest.png)
 
 - Up to 10 matches are shown. Results are ranked by exact name, whole-word prefix, plain prefix, word start, substring, then subsequence; subsequence matching starts at two characters.
 - Suggestions only appear at the end of the current line in plain text. They stay out of YAML frontmatter, fenced code blocks, inline code, inline math and `$$` math blocks.
@@ -31,12 +81,23 @@ Type a colon followed by letters, digits or hyphens at the end of plain text —
 - The query is limited to 32 characters. The list uses **↑↓**, **Enter** and **Esc**.
 - The feature is on by default. Turn it off in **Settings → SlashPlus → Suggest Lucide icons while typing** to stop colons from opening suggestions.
 
-### Emoji and Lucide finders
+### Open the finders from the menu
 
-The **Emoji** submenu has two finders with search, category chips, result counts and a card grid:
+The **Advanced → Emoji** submenu holds the Emojiall emoji and Lucide icon entries. Typing `/表情` finds the submenu and both of its entries directly.
 
-- **Emoji finder** - all 1,858 Emojiall emoji with Chinese names, shortcodes and 11 category filters (smileys, gestures, people, animals, nature, food, travel, objects, activities, symbols and flags).
-- **Lucide icon finder** - all 2,537 Lucide icons with the 45 official Lucide categories. Category chips sit in a horizontally scrollable bar that combines with search. A customizer lets you pick color, stroke width (0.5–4 px, default 2) and size (12–48, default 24); non-default values are encoded in the shortcode, for example `:phone-call|e03131|3|30:` (the hex color omits `#`). A plain `:icon-name:` is inserted when every value is at its default.
+![Searching emoji finds the submenu and both finders](docs/images/emoji-menu.png)
+
+### Emoji finder
+
+All 1,858 Emojiall emoji with Chinese names and shortcodes. Search by name or shortcode, filter by 11 categories (smileys, gestures, people, animals, nature, food, travel, objects, activities, symbols and flags), and watch the live result count above the card grid. Cards show the character with its shortcode; Enter inserts it. At most 300 results are listed, and the footer tells you to keep typing to narrow them down.
+
+![Emoji finder with category chips, result count and card grid](docs/images/emoji.png)
+
+### Lucide icon finder
+
+All 2,537 Lucide icons with the 45 official Lucide categories. Category chips sit in two horizontally scrollable rows and combine with search; at most 160 results are listed, with the same keep-typing hint. The customizer starts collapsed as a single row and expands to color, stroke width (0.5–4 px, default 2) and size (12–48, default 24). Non-default values are encoded in the shortcode, for example `:phone-call|e03131|3|30:` (the hex color omits `#`). A plain `:icon-name:` is inserted when every value is at its default.
+
+![Lucide icon finder with official categories and the style customizer](docs/images/lucide-finder.png)
 
 ### How shortcodes render
 
@@ -48,9 +109,19 @@ The **Emoji** submenu has two finders with search, category chips, result counts
 
 Select a single line of plain text in an editable note to show the floating **Text color / Font size** toolbar. The palette shows the twelve hues of the color wheel (red, red-orange, orange, yellow-orange, yellow, yellow-green, green, blue-green, blue, blue-violet, violet and red-violet) by default, and you can also enter a `#RRGGBB` value. Click the arrow beside the custom color field to open the **Common colors** dropdown, which lists all **210 colors** from [rgbpal.cn common colors](https://rgbpal.cn/commoncolors) across 13 categories (basic, reds, oranges, yellows, greens, blues, purples, pinks, grays, whites, eye protection, special and web-safe), showing names and HEX codes with search by Chinese name, English name or HEX and arrow-key/Enter selection. Choose a size from Default, 12, 14, 16, 18, 20, 24, 28, 32, 36, 40, 46, 52, 58, 64 or 70 px. Review the preview and click **Apply**; cancelling leaves the note unchanged.
 
+![Text color and size dialog with hues, custom color, sizes and preview](docs/images/text-style.png)
+
 You can also use the editor's right-click menu or **SlashPlus: Text color and size** in the command palette. Disable the automatic toolbar in **Settings → SlashPlus → Selection toolbar**. Keyboard users can select text, press Tab to focus the toolbar, use Left/Right to switch buttons, and press Enter; Escape dismisses it.
 
 Formatting is saved as an inline HTML `span` (`data-slash-plus="text"`) and remains readable without SlashPlus. Source mode shows the tags; rendering in Live Preview follows Obsidian's HTML support. Select the complete styled text again to edit it without nesting spans, or use **Reset color and size → Apply** to remove SlashPlus's styling. Code, properties, links, multiline selections and selections containing Markdown formatting syntax are rejected rather than rewritten. See [Obsidian's HTML limitations](https://obsidian.md/help/html).
+
+## Bases and diagrams
+
+Typing `/多维表格` finds the Bases table and list views, with the required Bases core plugin labelled on the right.
+
+![Searching data views finds the Bases table and list views](docs/images/data-views.png)
+
+Bases displays note properties; Mermaid renders a text-defined workflow. A Bases row represents a file, rather than an arbitrary spreadsheet cell. New views include Markdown notes in the current note's folder and its subfolders; a root-level note includes the whole vault. Edit filters and displayed properties in Bases. Gantt diagrams use independent Mermaid data and do not automatically synchronize with tasks or Bases. Copy [examples/demo-vault](examples/demo-vault) into a test vault to see the rendered result.
 
 ## Interface language
 
@@ -73,50 +144,6 @@ Language selection changes interface text only. Existing settings, `/` / `／` /
 Open **Settings → SlashPlus → Feature switches** to turn individual slash-menu options on or off. Options are listed by category, and every category except **Commands** starts collapsed — click a category heading to expand or collapse it. Submenu entries are nested and indented beneath their parent, and parents start collapsed — click the arrow before a parent to expand or collapse it. A disabled option, and every item of a disabled submenu, is hidden from the slash menu's browse list and search results; turning it back on restores it immediately without reloading.
 
 Each option has a six-dot drag handle before its name; drag it to change the order within the same category or submenu, with an accent-colored insertion line marking the drop position. The slash menu's browse order, search tie-breaking and the command palette's **Open insert menu** follow this order immediately. Use **Enable all features** to restore the default menu, or **Reset item order** to restore the built-in order. Choices are saved in `disabledCommands` and the order in `commandOrder`; other settings, native commands, pins and recent history are not changed. New options added in later versions are on by default at their built-in position.
-
-## Features
-
-| Area | What you can insert or run |
-| --- | --- |
-| All commands | Currently available Obsidian and enabled community-plugin commands, fuzzy search, pins, recent commands and hotkey hints |
-| Writing | Headings 1–6, ordered and unordered lists, tasks, Markdown tables, quotes, dividers, links, code blocks, block math |
-| Text formatting | Bold, italic, underline (`<u></u>`), strikethrough, highlights, inline code, inline math, comments, tags; colored highlights need Obsidian 1.14.0+ |
-| Callouts | Preset Lucide icons, icon IDs with preview, and collapsible callouts |
-| Content and references | Core templates, date/time, foldable callouts, footnotes, dynamic search results, heading links, heading embeds, block links, block embeds |
-| Bases | Table, cards and list views; existing `.base` embeds; version-aware kanban |
-| Visual thinking | Canvas, Excalidraw drawing integration; Mermaid flowchart, mind map, Gantt, class, sequence, state, pie, bar, line, timeline and entity relationship diagrams |
-| Icons and emoji | Lucide `:name:` shortcode suggestions while typing, 2,537-icon Lucide finder with 45 category filters and style customizer, 1,858-emoji Emojiall finder, Reading view and Live Preview rendering |
-| Media and properties | Attachments, images, audio, video, PDF pages; text, list, number, checkbox, date, datetime and tag properties |
-| Note actions | Daily notes, recording commands, slides, slides template, extract text into a note, outline, local graph and bookmarks |
-| Optional integrations | Tasks, Dataview, Meta Bind, Maps, Templater, Tracker, Excalidraw and Kanban |
-
-### Keep useful commands close
-
-Try `/保存`, `/settings`, or `/scf` to find an available command. Choose **All commands** (or **全部命令** in Chinese) to open a dedicated picker that also accepts queries containing spaces. Results show the command source and assigned hotkey.
-
-Pin commands with the pin button. Up to six pinned or recent commands appear above the complete insertion menu. On first upgrade, SlashPlus inherits the core command palette's pins and recent history; subsequent changes stay in SlashPlus. Manage pins and recent-command visibility in its settings.
-
-![All commands with pins and hotkey hints](docs/images/all-commands.png)
-
-For commands that operate on selected text, use **SlashPlus: Search all commands (keep selected text)** from the command palette. Cancelling a picker preserves the original text; unavailable commands preserve the query. The core Slash commands plugin may remain enabled. Its menu resumes when SlashPlus is disabled.
-
-### Give callouts a familiar icon
-
-Choose a preset or enter a Lucide icon ID. The picker adapts to window width and scrolls vertically when needed.
-
-![Responsive callout icon picker](docs/images/callout-icons.png)
-
-Custom icon mappings live in local plugin settings. Previously saved SVG icons still render and are sanitized: static shapes, gradients and internal references are kept; scripts, events, external resources and animation are removed. Icons render in Reading view, Live Preview and popout windows. Notes remain readable without SlashPlus, but custom icons may fall back to Obsidian's default.
-
-### Turn notes into a project view
-
-Bases displays note properties; Mermaid renders a text-defined workflow. The notes in this screenshot are included in the repository.
-
-![A Bases project table and a Mermaid workflow](docs/images/project-dashboard.png)
-
-A Bases row represents a file, rather than an arbitrary spreadsheet cell. New views include Markdown notes in the current note's folder and its subfolders; a root-level note includes the whole vault. Edit filters and displayed properties in Bases. Gantt diagrams use independent Mermaid data and do not automatically synchronize with tasks or Bases.
-
-![Searching for data views with dependency information](docs/images/data-views.png)
 
 ## Requirements and dependencies
 
@@ -177,6 +204,7 @@ The core Slash commands plugin can stay enabled; compatibility with other commun
 | `callout-icons.js` | Callout icon picker and sanitized SVG rendering |
 | `i18n/` | English and Simplified Chinese interface strings |
 | `lucide-data.json.gz`, `emoji-data.json.gz` | Compressed Lucide (2,537 icons, 45 categories) and Emoji (1,858 rows) data tables |
+| `docs/images/` | Feature screenshots used in this document |
 | `scripts/` | Build (`build.cjs`) and release verification (`check-release.cjs`) |
 | `tests/` | Node test suite covering menu, i18n, text styles, callouts, icon rendering/suggestions and release metadata |
 
