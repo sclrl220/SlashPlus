@@ -191,8 +191,10 @@ npm run check:release
 
 `npm test` 会先重新构建 `main.js` 再运行全部测试；`npm run check:release` 校验清单元数据、`LICENSE`、五个发布文件与压缩数据文件。可将 [演示笔记](examples/demo-vault) 复制到启用了 Bases 与 SlashPlus 的测试仓库中查看。参见[开发说明](docs/development.md)、[i18n 说明](docs/i18n.md)、[发布流程](docs/releasing.md)和[更新记录](CHANGELOG.md)。
 
-## 作者与许可
+## 作者、致谢与许可
 
 **sclrl220** · [MIT 许可证](LICENSE)
+
+SlashPlus 基于 [JeffShanCha](https://github.com/JeffShanCha) 的开源 Obsidian 插件 [InkSlash](https://github.com/JeffShanCha/inkslash) 修改而来，感谢原作者以 MIT 许可证开源。
 
 SlashPlus 与 Obsidian 及接入的第三方插件均为独立项目。

@@ -193,8 +193,10 @@ npm run check:release
 
 See [development notes](docs/development.md), [i18n notes](docs/i18n.md), [release instructions](docs/releasing.md) and the [changelog](CHANGELOG.md).
 
-## Author and license
+## Author, acknowledgements and license
 
 Created by **sclrl220** · [MIT License](LICENSE)
+
+SlashPlus builds on [InkSlash](https://github.com/JeffShanCha/inkslash), an open-source Obsidian plugin by [JeffShanCha](https://github.com/JeffShanCha). Thank you to JeffShanCha for making it available under the MIT License.
 
 Obsidian and the optional integrations are independent projects; SlashPlus is not affiliated with them.
