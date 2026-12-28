@@ -1,0 +1,9 @@
+{
+  "id": "slash-plus",
+  "name": "SlashPlus",
+  "version": "1.0.0",
+  "minAppVersion": "1.13.7",
+  "description": "Insert content and run available commands with a bilingual slash menu, fuzzy search, pinned commands, and callout icons.",
+  "author": "sclrl220",
+  "isDesktopOnly": false
+}

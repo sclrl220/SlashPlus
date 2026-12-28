@@ -1,0 +1,29 @@
+{
+  "name": "slash-plus",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bilingual, Chinese-first slash menu for Obsidian.",
+  "author": "sclrl220",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sclrl220/SlashPlus.git"
+  },
+  "scripts": {
+    "build": "node scripts/build.cjs",
+    "lint": "eslint plugin.js features.js callout-icons.js inline-icons.js icon-data.js icon-suggest.js command-menu.js text-style.js common-colors.js emoji-data.js lucide-icons.js i18n/*.js package.json --max-warnings 0",
+    "test": "npm run build && node --test tests/*.test.cjs",
+    "check:release": "node scripts/check-release.cjs"
+  },
+  "devDependencies": {
+    "@codemirror/language": "^6.13.1",
+    "@codemirror/state": "^6.5.0",
+    "@codemirror/view": "^6.38.6",
+    "esbuild": "0.28.2",
+    "eslint": "10.10.0",
+    "eslint-plugin-obsidianmd": "0.4.2",
+    "happy-dom": "20.14.3",
+    "moment": "2.30.1",
+    "yaml": "2.9.0"
+  }
+}

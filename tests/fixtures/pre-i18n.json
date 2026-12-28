@@ -1,0 +1,1613 @@
+{
+  "sourceCommit": "9b10bd4cffb36e05c5fecc07ceb9f9ee2835d9e6",
+  "defaultSettings": {
+    "aiCommandId": "",
+    "lineStartOnly": false,
+    "nativeCommandSearch": true,
+    "showRecentCommands": true,
+    "pinnedCommandIds": [],
+    "recentCommandIds": [],
+    "spreadsheetCommandId": "",
+    "customCalloutIcons": {}
+  },
+  "rootIds": [
+    "text",
+    "h1",
+    "h2",
+    "h3",
+    "ol",
+    "ul",
+    "code",
+    "quote",
+    "divider",
+    "link",
+    "format-menu",
+    "task",
+    "table",
+    "callout",
+    "internal-link",
+    "content-menu",
+    "reference-menu",
+    "spreadsheet",
+    "base-table",
+    "kanban",
+    "gantt",
+    "base-gallery",
+    "base-link",
+    "base-list",
+    "canvas",
+    "drawing",
+    "mindmap",
+    "flowchart",
+    "uml",
+    "charts-menu",
+    "math",
+    "embed",
+    "attachment",
+    "image",
+    "property",
+    "media-menu",
+    "shortcuts-menu",
+    "tasks-menu",
+    "dataview-menu",
+    "controls-menu",
+    "maps-menu",
+    "templater",
+    "tracker-menu"
+  ],
+  "commands": [
+    {
+      "id": "all-commands",
+      "label": "全部命令",
+      "icon": "terminal",
+      "category": "命令",
+      "action": "command-browser",
+      "description": "搜索 Obsidian 与已启用插件的命令",
+      "keywords": [
+        "命令面板",
+        "command palette",
+        "commands"
+      ]
+    },
+    {
+      "id": "text",
+      "label": "文本",
+      "icon": "type",
+      "category": "基础",
+      "keywords": [
+        "正文",
+        "text"
+      ],
+      "snippet": "%%CURSOR%%"
+    },
+    {
+      "id": "h1",
+      "label": "一级标题",
+      "icon": "heading-1",
+      "category": "基础",
+      "keywords": [
+        "标题",
+        "h1"
+      ],
+      "snippet": "# %%CURSOR%%"
+    },
+    {
+      "id": "h2",
+      "label": "二级标题",
+      "icon": "heading-2",
+      "category": "基础",
+      "keywords": [
+        "标题",
+        "h2"
+      ],
+      "snippet": "## %%CURSOR%%"
+    },
+    {
+      "id": "h3",
+      "label": "三级标题",
+      "icon": "heading-3",
+      "category": "基础",
+      "keywords": [
+        "标题",
+        "h3"
+      ],
+      "snippet": "### %%CURSOR%%"
+    },
+    {
+      "id": "ol",
+      "label": "有序列表",
+      "icon": "list-ordered",
+      "category": "基础",
+      "keywords": [
+        "编号",
+        "数字列表",
+        "ordered"
+      ],
+      "snippet": "1. %%CURSOR%%"
+    },
+    {
+      "id": "ul",
+      "label": "无序列表",
+      "icon": "list",
+      "category": "基础",
+      "keywords": [
+        "项目符号",
+        "bullet"
+      ],
+      "snippet": "- %%CURSOR%%"
+    },
+    {
+      "id": "code",
+      "label": "代码块",
+      "icon": "code-2",
+      "category": "基础",
+      "keywords": [
+        "代码",
+        "code"
+      ],
+      "snippet": "```\n%%CURSOR%%\n```"
+    },
+    {
+      "id": "quote",
+      "label": "引用",
+      "icon": "quote",
+      "category": "基础",
+      "keywords": [
+        "blockquote",
+        "引用块"
+      ],
+      "snippet": "> %%CURSOR%%"
+    },
+    {
+      "id": "divider",
+      "label": "分隔线",
+      "icon": "minus",
+      "category": "基础",
+      "keywords": [
+        "横线",
+        "divider",
+        "hr"
+      ],
+      "snippet": "---\n%%CURSOR%%"
+    },
+    {
+      "id": "link",
+      "label": "链接",
+      "icon": "link",
+      "category": "基础",
+      "keywords": [
+        "网址",
+        "URL",
+        "link"
+      ],
+      "snippet": "[%%CURSOR%%](https://)"
+    },
+    {
+      "id": "format-menu",
+      "label": "文本格式",
+      "icon": "type",
+      "category": "基础",
+      "action": "group",
+      "description": "四级标题 · 五级标题 · 六级标题 · 加粗 · 斜体 · 删除线 · 高亮 · 行内代码 · 行内公式 · 隐藏注释 · 彩色高亮 · 标签",
+      "childIds": [
+        "h4",
+        "h5",
+        "h6",
+        "bold",
+        "italic",
+        "strike",
+        "highlight",
+        "inline-code",
+        "inline-math",
+        "comment",
+        "color-highlight",
+        "tag"
+      ]
+    },
+    {
+      "id": "h4",
+      "label": "四级标题",
+      "icon": "heading-4",
+      "description": "H4 标题",
+      "action": "extra",
+      "keywords": [],
+      "prefix": "#### ",
+      "block": true,
+      "category": "文本格式"
+    },
+    {
+      "id": "h5",
+      "label": "五级标题",
+      "icon": "heading-5",
+      "description": "H5 标题",
+      "action": "extra",
+      "keywords": [],
+      "prefix": "##### ",
+      "block": true,
+      "category": "文本格式"
+    },
+    {
+      "id": "h6",
+      "label": "六级标题",
+      "icon": "heading-6",
+      "description": "H6 标题",
+      "action": "extra",
+      "keywords": [],
+      "prefix": "###### ",
+      "block": true,
+      "category": "文本格式"
+    },
+    {
+      "id": "bold",
+      "label": "加粗",
+      "icon": "bold",
+      "description": "可应用到选中文本；从命令面板打开菜单保留选区",
+      "action": "extra",
+      "keywords": [],
+      "wrap": "**",
+      "category": "文本格式"
+    },
+    {
+      "id": "italic",
+      "label": "斜体",
+      "icon": "italic",
+      "description": "可应用到选中文本；从命令面板打开菜单保留选区",
+      "action": "extra",
+      "keywords": [],
+      "wrap": "*",
+      "category": "文本格式"
+    },
+    {
+      "id": "strike",
+      "label": "删除线",
+      "icon": "strikethrough",
+      "description": "可应用到选中文本；从命令面板打开菜单保留选区",
+      "action": "extra",
+      "keywords": [],
+      "wrap": "~~",
+      "category": "文本格式"
+    },
+    {
+      "id": "highlight",
+      "label": "高亮",
+      "icon": "highlighter",
+      "description": "可应用到选中文本；从命令面板打开菜单保留选区",
+      "action": "extra",
+      "keywords": [],
+      "wrap": "==",
+      "category": "文本格式"
+    },
+    {
+      "id": "inline-code",
+      "label": "行内代码",
+      "icon": "code",
+      "description": "可应用到选中文本；从命令面板打开菜单保留选区",
+      "action": "extra",
+      "keywords": [],
+      "wrap": "`",
+      "category": "文本格式"
+    },
+    {
+      "id": "inline-math",
+      "label": "行内公式",
+      "icon": "sigma",
+      "description": "可应用到选中文本；从命令面板打开菜单保留选区",
+      "action": "extra",
+      "keywords": [],
+      "wrap": "$",
+      "category": "文本格式"
+    },
+    {
+      "id": "comment",
+      "label": "隐藏注释",
+      "icon": "message-square-off",
+      "description": "可应用到选中文本；从命令面板打开菜单保留选区",
+      "action": "extra",
+      "keywords": [],
+      "wrap": "%%",
+      "category": "文本格式"
+    },
+    {
+      "id": "color-highlight",
+      "label": "彩色高亮",
+      "icon": "palette",
+      "description": "选择红、橙、绿、蓝、紫色高亮",
+      "action": "extra",
+      "keywords": [],
+      "minVersion": "1.14.0",
+      "category": "文本格式"
+    },
+    {
+      "id": "tag",
+      "label": "标签",
+      "icon": "tag",
+      "description": "插入标签，支持层级标签",
+      "action": "extra",
+      "keywords": [],
+      "category": "文本格式"
+    },
+    {
+      "id": "task",
+      "label": "任务",
+      "icon": "square-check-big",
+      "category": "常用",
+      "keywords": [
+        "待办",
+        "todo",
+        "checkbox"
+      ],
+      "snippet": "- [ ] %%CURSOR%%"
+    },
+    {
+      "id": "table",
+      "label": "表格",
+      "icon": "table-2",
+      "category": "常用",
+      "keywords": [
+        "table",
+        "普通表格",
+        "markdown"
+      ],
+      "description": "普通 Markdown 表格",
+      "snippet": "| 列 1 | 列 2 |\n| --- | --- |\n| %%CURSOR%% |  |"
+    },
+    {
+      "id": "callout",
+      "label": "提示块",
+      "icon": "message-square-text",
+      "category": "常用",
+      "keywords": [
+        "callout",
+        "提示",
+        "备注",
+        "高亮块",
+        "图标"
+      ],
+      "action": "callout"
+    },
+    {
+      "id": "internal-link",
+      "label": "内部链接",
+      "icon": "links",
+      "category": "常用",
+      "keywords": [
+        "双链",
+        "wikilink",
+        "笔记链接"
+      ],
+      "snippet": "[[%%CURSOR%%]]"
+    },
+    {
+      "id": "content-menu",
+      "label": "模板与内容",
+      "icon": "file-plus",
+      "category": "常用",
+      "action": "group",
+      "description": "插入模板 · 日期与时间 · 折叠提示块 · 脚注 · 动态搜索结果",
+      "childIds": [
+        "template",
+        "datetime",
+        "fold-callout",
+        "footnote",
+        "query"
+      ]
+    },
+    {
+      "id": "template",
+      "label": "插入模板",
+      "icon": "files",
+      "description": "选择模板，展开日期、时间和标题变量",
+      "action": "extra",
+      "keywords": [],
+      "dependency": {
+        "core": "templates",
+        "name": "模板"
+      },
+      "category": "模板与内容"
+    },
+    {
+      "id": "datetime",
+      "label": "日期与时间",
+      "icon": "calendar-clock",
+      "description": "选择常用格式或自定义 Moment 格式",
+      "action": "extra",
+      "keywords": [],
+      "category": "模板与内容"
+    },
+    {
+      "id": "fold-callout",
+      "label": "折叠提示块",
+      "icon": "panel-top-close",
+      "description": "选择样式，以及默认展开或折叠",
+      "action": "extra",
+      "keywords": [],
+      "category": "模板与内容"
+    },
+    {
+      "id": "footnote",
+      "label": "脚注",
+      "icon": "superscript",
+      "description": "自动编号，并在文末添加脚注内容",
+      "action": "extra",
+      "keywords": [],
+      "category": "模板与内容"
+    },
+    {
+      "id": "query",
+      "label": "动态搜索结果",
+      "icon": "search",
+      "description": "按标签、路径、待办条件嵌入实时搜索结果",
+      "action": "extra",
+      "keywords": [],
+      "category": "模板与内容"
+    },
+    {
+      "id": "reference-menu",
+      "label": "标题与块引用",
+      "icon": "text-quote",
+      "category": "常用",
+      "action": "group",
+      "description": "标题链接 · 嵌入标题章节 · 块链接 · 嵌入文本块",
+      "childIds": [
+        "heading-link",
+        "heading-embed",
+        "block-link",
+        "block-embed"
+      ]
+    },
+    {
+      "id": "heading-link",
+      "label": "标题链接",
+      "icon": "link",
+      "description": "先选择笔记，再选择标题或已有块 ID",
+      "action": "extra",
+      "keywords": [],
+      "embed": false,
+      "reference": "heading",
+      "category": "标题与块引用"
+    },
+    {
+      "id": "heading-embed",
+      "label": "嵌入标题章节",
+      "icon": "link",
+      "description": "先选择笔记，再选择标题或已有块 ID",
+      "action": "extra",
+      "keywords": [],
+      "embed": true,
+      "reference": "heading",
+      "category": "标题与块引用"
+    },
+    {
+      "id": "block-link",
+      "label": "块链接",
+      "icon": "link",
+      "description": "先选择笔记，再选择标题或已有块 ID",
+      "action": "extra",
+      "keywords": [],
+      "embed": false,
+      "reference": "block",
+      "category": "标题与块引用"
+    },
+    {
+      "id": "block-embed",
+      "label": "嵌入文本块",
+      "icon": "link",
+      "description": "先选择笔记，再选择标题或已有块 ID",
+      "action": "extra",
+      "keywords": [],
+      "embed": true,
+      "reference": "block",
+      "category": "标题与块引用"
+    },
+    {
+      "id": "spreadsheet",
+      "label": "电子表格",
+      "icon": "sheet",
+      "category": "数据",
+      "keywords": [
+        "excel",
+        "sheet",
+        "spreadsheet",
+        "单元格"
+      ],
+      "action": "spreadsheet"
+    },
+    {
+      "id": "base-table",
+      "label": "表格",
+      "icon": "table",
+      "category": "多维表格",
+      "keywords": [
+        "base",
+        "bases",
+        "数据库",
+        "多维表格",
+        "数据表"
+      ],
+      "action": "base",
+      "view": "table"
+    },
+    {
+      "id": "kanban",
+      "label": "看板",
+      "icon": "columns-3",
+      "category": "多维表格",
+      "keywords": [
+        "kanban",
+        "状态",
+        "项目管理"
+      ],
+      "action": "kanban"
+    },
+    {
+      "id": "gantt",
+      "label": "甘特图",
+      "icon": "chart-no-axes-gantt",
+      "category": "多维表格",
+      "keywords": [
+        "gantt",
+        "排期",
+        "时间轴",
+        "项目计划"
+      ],
+      "action": "diagram",
+      "diagram": "gantt",
+      "description": "Mermaid 排期图 · 编辑文字更新图表"
+    },
+    {
+      "id": "base-gallery",
+      "label": "画册",
+      "icon": "layout-grid",
+      "category": "多维表格",
+      "keywords": [
+        "base",
+        "bases",
+        "gallery",
+        "cards",
+        "相册",
+        "卡片",
+        "多维表格"
+      ],
+      "action": "base",
+      "view": "cards"
+    },
+    {
+      "id": "base-link",
+      "label": "关联已有多维表格",
+      "icon": "square-library",
+      "category": "多维表格",
+      "keywords": [
+        "base",
+        "bases",
+        "关联",
+        "数据库",
+        "多维表格",
+        "嵌入"
+      ],
+      "action": "base-link"
+    },
+    {
+      "id": "base-list",
+      "label": "列表视图",
+      "icon": "list",
+      "description": "按笔记属性筛选的 Bases 列表",
+      "action": "extra",
+      "keywords": [],
+      "category": "多维表格",
+      "dependency": {
+        "core": "bases",
+        "name": "Bases"
+      },
+      "kind": "base-list"
+    },
+    {
+      "id": "canvas",
+      "label": "画板",
+      "icon": "layout-dashboard",
+      "category": "绘图",
+      "keywords": [
+        "canvas",
+        "白板",
+        "画布"
+      ],
+      "action": "canvas"
+    },
+    {
+      "id": "drawing",
+      "label": "手绘画板",
+      "icon": "pencil-ruler",
+      "category": "绘图",
+      "keywords": [
+        "excalidraw",
+        "手绘",
+        "白板",
+        "涂鸦"
+      ],
+      "action": "drawing"
+    },
+    {
+      "id": "mindmap",
+      "label": "思维导图",
+      "icon": "git-fork",
+      "category": "绘图",
+      "keywords": [
+        "mindmap",
+        "脑图",
+        "思维导图"
+      ],
+      "action": "diagram",
+      "diagram": "mindmap",
+      "description": "Mermaid · 中心主题与层级分支"
+    },
+    {
+      "id": "flowchart",
+      "label": "流程图",
+      "icon": "workflow",
+      "category": "绘图",
+      "keywords": [
+        "flowchart",
+        "流程",
+        "mermaid"
+      ],
+      "action": "diagram",
+      "diagram": "flowchart",
+      "description": "Mermaid · 流程步骤与判断分支"
+    },
+    {
+      "id": "uml",
+      "label": "UML 图",
+      "icon": "network",
+      "category": "绘图",
+      "keywords": [
+        "uml",
+        "类图",
+        "class",
+        "时序图",
+        "sequence",
+        "状态图"
+      ],
+      "action": "uml",
+      "description": "Mermaid · 类图、时序图、状态图"
+    },
+    {
+      "id": "charts-menu",
+      "label": "更多图表",
+      "icon": "chart-no-axes-combined",
+      "category": "绘图",
+      "action": "group",
+      "description": "饼图 · 柱状图 · 折线图 · 时间线 · 实体关系图",
+      "childIds": [
+        "chart-pie",
+        "chart-bar",
+        "chart-line",
+        "chart-timeline",
+        "chart-er"
+      ]
+    },
+    {
+      "id": "chart-pie",
+      "label": "饼图",
+      "icon": "chart-no-axes-combined",
+      "description": "Mermaid · 编辑数据与标签更新图表",
+      "action": "extra",
+      "keywords": [],
+      "diagram": "pie",
+      "category": "更多图表"
+    },
+    {
+      "id": "chart-bar",
+      "label": "柱状图",
+      "icon": "chart-no-axes-combined",
+      "description": "Mermaid · 编辑数据与标签更新图表",
+      "action": "extra",
+      "keywords": [],
+      "diagram": "bar",
+      "category": "更多图表"
+    },
+    {
+      "id": "chart-line",
+      "label": "折线图",
+      "icon": "chart-no-axes-combined",
+      "description": "Mermaid · 编辑数据与标签更新图表",
+      "action": "extra",
+      "keywords": [],
+      "diagram": "line",
+      "category": "更多图表"
+    },
+    {
+      "id": "chart-timeline",
+      "label": "时间线",
+      "icon": "chart-no-axes-combined",
+      "description": "Mermaid · 编辑数据与标签更新图表",
+      "action": "extra",
+      "keywords": [],
+      "diagram": "timeline",
+      "category": "更多图表"
+    },
+    {
+      "id": "chart-er",
+      "label": "实体关系图",
+      "icon": "chart-no-axes-combined",
+      "description": "Mermaid · 编辑数据与标签更新图表",
+      "action": "extra",
+      "keywords": [],
+      "diagram": "er",
+      "category": "更多图表"
+    },
+    {
+      "id": "math",
+      "label": "公式",
+      "icon": "sigma",
+      "category": "高级",
+      "keywords": [
+        "数学",
+        "math",
+        "latex"
+      ],
+      "snippet": "$$\n%%CURSOR%%\n$$"
+    },
+    {
+      "id": "embed",
+      "label": "嵌入",
+      "icon": "file-input",
+      "category": "高级",
+      "keywords": [
+        "embed",
+        "嵌入笔记",
+        "嵌入文件"
+      ],
+      "snippet": "![[%%CURSOR%%]]"
+    },
+    {
+      "id": "attachment",
+      "label": "附件",
+      "icon": "paperclip",
+      "category": "高级",
+      "keywords": [
+        "文件",
+        "attachment",
+        "上传"
+      ],
+      "action": "attachment"
+    },
+    {
+      "id": "image",
+      "label": "图片",
+      "icon": "image",
+      "category": "高级",
+      "keywords": [
+        "图片",
+        "image",
+        "照片"
+      ],
+      "action": "image"
+    },
+    {
+      "id": "property",
+      "label": "属性",
+      "icon": "list-plus",
+      "category": "高级",
+      "keywords": [
+        "property",
+        "properties",
+        "元数据",
+        "frontmatter"
+      ],
+      "description": "选择文本、列表、数字、复选框、日期、日期时间或标签类型",
+      "action": "extra"
+    },
+    {
+      "id": "media-menu",
+      "label": "音视频与 PDF",
+      "icon": "files",
+      "category": "高级",
+      "action": "group",
+      "description": "PDF 文档 · 音频 · 视频",
+      "childIds": [
+        "pdf",
+        "audio",
+        "video"
+      ]
+    },
+    {
+      "id": "pdf",
+      "label": "PDF 文档",
+      "icon": "file-text",
+      "description": "选择仓库中的 PDF，可指定页码",
+      "action": "extra",
+      "keywords": [],
+      "media": "pdf",
+      "category": "音视频与 PDF"
+    },
+    {
+      "id": "audio",
+      "label": "音频",
+      "icon": "music",
+      "description": "选择仓库中的音频并嵌入播放器",
+      "action": "extra",
+      "keywords": [],
+      "media": "audio",
+      "category": "音视频与 PDF"
+    },
+    {
+      "id": "video",
+      "label": "视频",
+      "icon": "video",
+      "description": "选择仓库中的视频并嵌入播放器",
+      "action": "extra",
+      "keywords": [],
+      "media": "video",
+      "category": "音视频与 PDF"
+    },
+    {
+      "id": "shortcuts-menu",
+      "label": "笔记快捷操作",
+      "icon": "zap",
+      "category": "快捷操作",
+      "action": "group",
+      "description": "打开今日日记 · 开始录音 · 停止录音 · 播放幻灯片 · 幻灯片模板 · 提取为新笔记 · 大纲导航 · 局部关系图 · 收藏当前笔记",
+      "childIds": [
+        "daily-note",
+        "record-start",
+        "record-stop",
+        "slides-start",
+        "slides-template",
+        "extract-note",
+        "outline",
+        "local-graph",
+        "bookmark"
+      ]
+    },
+    {
+      "id": "daily-note",
+      "label": "打开今日日记",
+      "icon": "calendar-days",
+      "description": "沿用日记插件的目录和模板设置",
+      "action": "extra",
+      "keywords": [],
+      "dependency": {
+        "core": "daily-notes",
+        "name": "日记"
+      },
+      "commandId": "daily-notes",
+      "category": "笔记快捷操作"
+    },
+    {
+      "id": "record-start",
+      "label": "开始录音",
+      "icon": "mic",
+      "description": "录音核心插件 · 停止后插入音频",
+      "action": "extra",
+      "keywords": [],
+      "dependency": {
+        "core": "audio-recorder",
+        "name": "录音机"
+      },
+      "commandId": "audio-recorder:start",
+      "category": "笔记快捷操作"
+    },
+    {
+      "id": "record-stop",
+      "label": "停止录音",
+      "icon": "square",
+      "description": "停止录音并保存到当前笔记",
+      "action": "extra",
+      "keywords": [],
+      "dependency": {
+        "core": "audio-recorder",
+        "name": "录音机"
+      },
+      "commandId": "audio-recorder:stop",
+      "category": "笔记快捷操作"
+    },
+    {
+      "id": "slides-start",
+      "label": "播放幻灯片",
+      "icon": "presentation",
+      "description": "以 --- 分隔页面的 Markdown 演示",
+      "action": "extra",
+      "keywords": [],
+      "dependency": {
+        "core": "slides",
+        "name": "幻灯片"
+      },
+      "commandId": "slides:start",
+      "category": "笔记快捷操作"
+    },
+    {
+      "id": "slides-template",
+      "label": "幻灯片模板",
+      "icon": "panels-top-left",
+      "description": "插入封面、内容页和结束页",
+      "action": "extra",
+      "keywords": [],
+      "category": "笔记快捷操作"
+    },
+    {
+      "id": "extract-note",
+      "label": "提取为新笔记",
+      "icon": "scissors",
+      "description": "选中文本后从命令面板打开菜单；或选择原文段落",
+      "action": "extra",
+      "keywords": [],
+      "category": "笔记快捷操作"
+    },
+    {
+      "id": "outline",
+      "label": "大纲导航",
+      "icon": "list-tree",
+      "description": "打开当前笔记的大纲",
+      "action": "extra",
+      "keywords": [],
+      "dependency": {
+        "core": "outline",
+        "name": "大纲"
+      },
+      "commandId": "outline:open",
+      "category": "笔记快捷操作"
+    },
+    {
+      "id": "local-graph",
+      "label": "局部关系图",
+      "icon": "git-fork",
+      "description": "查看当前笔记关联的笔记",
+      "action": "extra",
+      "keywords": [],
+      "dependency": {
+        "core": "graph",
+        "name": "关系图谱"
+      },
+      "commandId": "graph:open-local",
+      "category": "笔记快捷操作"
+    },
+    {
+      "id": "bookmark",
+      "label": "收藏当前笔记",
+      "icon": "bookmark-plus",
+      "description": "打开书签对话框，可选择收藏位置",
+      "action": "extra",
+      "keywords": [],
+      "dependency": {
+        "core": "bookmarks",
+        "name": "书签"
+      },
+      "commandId": "bookmarks:bookmark-current-view",
+      "category": "笔记快捷操作"
+    },
+    {
+      "id": "tasks-menu",
+      "label": "高级任务",
+      "icon": "list-checks",
+      "category": "插件扩展",
+      "action": "group",
+      "description": "截止日期与重复任务 · 创建或编辑任务 · 任务汇总",
+      "childIds": [
+        "tasks-create",
+        "tasks-edit",
+        "tasks-query"
+      ]
+    },
+    {
+      "id": "tasks-create",
+      "label": "截止日期与重复任务",
+      "icon": "calendar-check",
+      "description": "填写任务、截止日期和重复周期",
+      "action": "extra",
+      "keywords": [],
+      "dependency": {
+        "plugin": "obsidian-tasks-plugin",
+        "name": "Tasks"
+      },
+      "category": "高级任务"
+    },
+    {
+      "id": "tasks-edit",
+      "label": "创建或编辑任务",
+      "icon": "pencil",
+      "description": "打开 Tasks 完整任务编辑器，沿用插件设置",
+      "action": "extra",
+      "keywords": [],
+      "dependency": {
+        "plugin": "obsidian-tasks-plugin",
+        "name": "Tasks"
+      },
+      "commandId": "obsidian-tasks-plugin:edit-task",
+      "category": "高级任务"
+    },
+    {
+      "id": "tasks-query",
+      "label": "任务汇总",
+      "icon": "list-filter",
+      "description": "未完成、今天到期、逾期、重复任务",
+      "action": "extra",
+      "keywords": [],
+      "dependency": {
+        "plugin": "obsidian-tasks-plugin",
+        "name": "Tasks"
+      },
+      "category": "高级任务"
+    },
+    {
+      "id": "dataview-menu",
+      "label": "动态查询",
+      "icon": "database",
+      "category": "插件扩展",
+      "action": "group",
+      "description": "笔记列表查询 · 属性表格查询 · 待办任务查询 · 日期日历查询 · 笔记数量统计",
+      "childIds": [
+        "dv-list",
+        "dv-table",
+        "dv-task",
+        "dv-calendar",
+        "dv-stats"
+      ]
+    },
+    {
+      "id": "dv-list",
+      "label": "笔记列表查询",
+      "icon": "database",
+      "description": "Dataview · 可指定查询目录",
+      "action": "extra",
+      "keywords": [],
+      "dependency": {
+        "plugin": "dataview",
+        "name": "Dataview"
+      },
+      "queryKind": "list",
+      "category": "动态查询"
+    },
+    {
+      "id": "dv-table",
+      "label": "属性表格查询",
+      "icon": "database",
+      "description": "Dataview · 可指定查询目录",
+      "action": "extra",
+      "keywords": [],
+      "dependency": {
+        "plugin": "dataview",
+        "name": "Dataview"
+      },
+      "queryKind": "table",
+      "category": "动态查询"
+    },
+    {
+      "id": "dv-task",
+      "label": "待办任务查询",
+      "icon": "database",
+      "description": "Dataview · 可指定查询目录",
+      "action": "extra",
+      "keywords": [],
+      "dependency": {
+        "plugin": "dataview",
+        "name": "Dataview"
+      },
+      "queryKind": "task",
+      "category": "动态查询"
+    },
+    {
+      "id": "dv-calendar",
+      "label": "日期日历查询",
+      "icon": "database",
+      "description": "Dataview · 可指定查询目录",
+      "action": "extra",
+      "keywords": [],
+      "dependency": {
+        "plugin": "dataview",
+        "name": "Dataview"
+      },
+      "queryKind": "calendar",
+      "category": "动态查询"
+    },
+    {
+      "id": "dv-stats",
+      "label": "笔记数量统计",
+      "icon": "database",
+      "description": "Dataview · 可指定查询目录",
+      "action": "extra",
+      "keywords": [],
+      "dependency": {
+        "plugin": "dataview",
+        "name": "Dataview"
+      },
+      "queryKind": "stats",
+      "category": "动态查询"
+    },
+    {
+      "id": "controls-menu",
+      "label": "交互控件",
+      "icon": "sliders-horizontal",
+      "category": "插件扩展",
+      "action": "group",
+      "description": "文本输入 · 数字输入 · 开关 · 下拉选择 · 滑块 · 日期选择器 · 命令按钮",
+      "childIds": [
+        "mb-text",
+        "mb-number",
+        "mb-toggle",
+        "mb-inlineSelect",
+        "mb-slider",
+        "mb-datePicker",
+        "mb-button"
+      ]
+    },
+    {
+      "id": "mb-text",
+      "label": "文本输入",
+      "icon": "sliders-horizontal",
+      "description": "Meta Bind · 绑定当前笔记属性",
+      "action": "extra",
+      "keywords": [],
+      "dependency": {
+        "plugin": "obsidian-meta-bind-plugin",
+        "name": "Meta Bind"
+      },
+      "input": "text",
+      "category": "交互控件"
+    },
+    {
+      "id": "mb-number",
+      "label": "数字输入",
+      "icon": "sliders-horizontal",
+      "description": "Meta Bind · 绑定当前笔记属性",
+      "action": "extra",
+      "keywords": [],
+      "dependency": {
+        "plugin": "obsidian-meta-bind-plugin",
+        "name": "Meta Bind"
+      },
+      "input": "number",
+      "category": "交互控件"
+    },
+    {
+      "id": "mb-toggle",
+      "label": "开关",
+      "icon": "sliders-horizontal",
+      "description": "Meta Bind · 绑定当前笔记属性",
+      "action": "extra",
+      "keywords": [],
+      "dependency": {
+        "plugin": "obsidian-meta-bind-plugin",
+        "name": "Meta Bind"
+      },
+      "input": "toggle",
+      "category": "交互控件"
+    },
+    {
+      "id": "mb-inlineSelect",
+      "label": "下拉选择",
+      "icon": "sliders-horizontal",
+      "description": "Meta Bind · 绑定当前笔记属性",
+      "action": "extra",
+      "keywords": [],
+      "dependency": {
+        "plugin": "obsidian-meta-bind-plugin",
+        "name": "Meta Bind"
+      },
+      "input": "inlineSelect",
+      "category": "交互控件"
+    },
+    {
+      "id": "mb-slider",
+      "label": "滑块",
+      "icon": "sliders-horizontal",
+      "description": "Meta Bind · 绑定当前笔记属性",
+      "action": "extra",
+      "keywords": [],
+      "dependency": {
+        "plugin": "obsidian-meta-bind-plugin",
+        "name": "Meta Bind"
+      },
+      "input": "slider",
+      "category": "交互控件"
+    },
+    {
+      "id": "mb-datePicker",
+      "label": "日期选择器",
+      "icon": "sliders-horizontal",
+      "description": "Meta Bind · 绑定当前笔记属性",
+      "action": "extra",
+      "keywords": [],
+      "dependency": {
+        "plugin": "obsidian-meta-bind-plugin",
+        "name": "Meta Bind"
+      },
+      "input": "datePicker",
+      "category": "交互控件"
+    },
+    {
+      "id": "mb-button",
+      "label": "命令按钮",
+      "icon": "mouse-pointer-click",
+      "description": "选择现有命令，插入可点击按钮",
+      "action": "extra",
+      "keywords": [],
+      "dependency": {
+        "plugin": "obsidian-meta-bind-plugin",
+        "name": "Meta Bind"
+      },
+      "category": "交互控件"
+    },
+    {
+      "id": "maps-menu",
+      "label": "地图",
+      "icon": "map-pinned",
+      "category": "插件扩展",
+      "action": "group",
+      "description": "地图视图 · 添加地点坐标",
+      "childIds": [
+        "map-view",
+        "map-coordinate"
+      ]
+    },
+    {
+      "id": "map-view",
+      "label": "地图视图",
+      "icon": "map",
+      "description": "Bases 地图 · 使用 coordinates 属性定位",
+      "action": "extra",
+      "keywords": [],
+      "dependency": {
+        "plugin": "maps",
+        "name": "Maps"
+      },
+      "minVersion": "1.13.1",
+      "needsBases": true,
+      "category": "地图"
+    },
+    {
+      "id": "map-coordinate",
+      "label": "添加地点坐标",
+      "icon": "map-pin",
+      "description": "为当前笔记添加经纬度属性",
+      "action": "extra",
+      "keywords": [],
+      "category": "地图"
+    },
+    {
+      "id": "templater",
+      "label": "高级模板",
+      "icon": "file-code",
+      "description": "打开 Templater 模板选择器",
+      "action": "extra",
+      "keywords": [],
+      "category": "插件扩展",
+      "dependency": {
+        "plugin": "templater-obsidian",
+        "name": "Templater"
+      },
+      "commandId": "templater-obsidian:insert-templater"
+    },
+    {
+      "id": "tracker-menu",
+      "label": "习惯与数据追踪",
+      "icon": "chart-line",
+      "category": "插件扩展",
+      "action": "group",
+      "description": "习惯日历 · 趋势折线图 · 追踪柱状图",
+      "childIds": [
+        "tracker-month",
+        "tracker-line",
+        "tracker-bar"
+      ]
+    },
+    {
+      "id": "tracker-month",
+      "label": "习惯日历",
+      "icon": "chart-line",
+      "description": "Tracker · 从按日期命名的笔记读取标签或属性",
+      "action": "extra",
+      "keywords": [],
+      "dependency": {
+        "plugin": "obsidian-tracker",
+        "name": "Tracker"
+      },
+      "trackerChart": "month",
+      "category": "习惯与数据追踪"
+    },
+    {
+      "id": "tracker-line",
+      "label": "趋势折线图",
+      "icon": "chart-line",
+      "description": "Tracker · 从按日期命名的笔记读取标签或属性",
+      "action": "extra",
+      "keywords": [],
+      "dependency": {
+        "plugin": "obsidian-tracker",
+        "name": "Tracker"
+      },
+      "trackerChart": "line",
+      "category": "习惯与数据追踪"
+    },
+    {
+      "id": "tracker-bar",
+      "label": "追踪柱状图",
+      "icon": "chart-line",
+      "description": "Tracker · 从按日期命名的笔记读取标签或属性",
+      "action": "extra",
+      "keywords": [],
+      "dependency": {
+        "plugin": "obsidian-tracker",
+        "name": "Tracker"
+      },
+      "trackerChart": "bar",
+      "category": "习惯与数据追踪"
+    }
+  ],
+  "calloutPresets": [
+    [
+      "lightbulb",
+      "灵感"
+    ],
+    [
+      "info",
+      "信息"
+    ],
+    [
+      "circle-alert",
+      "注意"
+    ],
+    [
+      "triangle-alert",
+      "警告"
+    ],
+    [
+      "circle-check-big",
+      "完成"
+    ],
+    [
+      "circle-help",
+      "问题"
+    ],
+    [
+      "pin",
+      "重点"
+    ],
+    [
+      "bookmark",
+      "书签"
+    ],
+    [
+      "star",
+      "收藏"
+    ],
+    [
+      "quote",
+      "引用"
+    ],
+    [
+      "message-square-text",
+      "备注"
+    ],
+    [
+      "bell",
+      "提醒"
+    ],
+    [
+      "flag",
+      "标记"
+    ],
+    [
+      "heart",
+      "喜欢"
+    ],
+    [
+      "flame",
+      "热门"
+    ],
+    [
+      "zap",
+      "闪电"
+    ],
+    [
+      "sparkles",
+      "AI / 灵感"
+    ],
+    [
+      "rocket",
+      "启动"
+    ],
+    [
+      "target",
+      "目标"
+    ],
+    [
+      "badge-check",
+      "确认"
+    ]
+  ],
+  "diagrams": {
+    "gantt": "```mermaid\ngantt\n    title 项目计划\n    dateFormat YYYY-MM-DD\n    axisFormat %m/%d\n    section 规划\n    %%CURSOR%%需求整理 :a1, 2026-09-11, 3d\n    方案设计 :a2, after a1, 2d\n    section 执行\n    开发实现 :a3, after a2, 5d\n    测试验收 :a4, after a3, 2d\n```",
+    "mindmap": "```mermaid\nmindmap\n  root((%%CURSOR%%中心主题))\n    分支一\n      想法一\n      想法二\n    分支二\n      想法三\n```",
+    "flowchart": "```mermaid\nflowchart TD\n    A[开始] --> B[%%CURSOR%%处理步骤]\n    B --> C{是否完成}\n    C -->|是| D[结束]\n    C -->|否| B\n```",
+    "class": "```mermaid\nclassDiagram\n    class Project {\n        +String name\n        +%%CURSOR%%start()\n    }\n    class Task {\n        +String title\n        +Boolean done\n        +complete()\n    }\n    Project \"1\" --> \"*\" Task : contains\n```",
+    "sequence": "```mermaid\nsequenceDiagram\n    actor User as 用户\n    participant App as 应用\n    participant Service as 服务\n    User->>App: %%CURSOR%%发起请求\n    App->>Service: 处理请求\n    Service-->>App: 返回结果\n    App-->>User: 展示结果\n```",
+    "state": "```mermaid\nstateDiagram-v2\n    state \"%%CURSOR%%待处理\" as Todo\n    state \"进行中\" as Doing\n    state \"已完成\" as Done\n    [*] --> Todo\n    Todo --> Doing: 开始\n    Doing --> Done: 完成\n    Done --> [*]\n```"
+  },
+  "charts": {
+    "pie": "```mermaid\npie title 数据占比\n    \"类别一\" : 40\n    \"类别二\" : 35\n    \"类别三\" : 25\n```",
+    "bar": "```mermaid\nxychart-beta\n    title \"月度数据\"\n    x-axis [\"一月\", \"二月\", \"三月\", \"四月\"]\n    y-axis \"数量\" 0 --> 100\n    bar [30, 55, 45, 80]\n```",
+    "line": "```mermaid\nxychart-beta\n    title \"趋势变化\"\n    x-axis [\"一月\", \"二月\", \"三月\", \"四月\"]\n    y-axis \"数值\" 0 --> 100\n    line [25, 40, 65, 80]\n```",
+    "timeline": "```mermaid\ntimeline\n    title 项目时间线\n    规划阶段 : 需求整理 : 方案评审\n    实施阶段 : 开发 : 测试\n    发布阶段 : 上线 : 复盘\n```",
+    "er": "```mermaid\nerDiagram\n    PROJECT ||--o{ TASK : contains\n    PROJECT {\n        int id PK\n        string name\n    }\n    TASK {\n        int id PK\n        int project_id FK\n        string title\n        boolean done\n    }\n```"
+  },
+  "bases": [
+    {
+      "file": {
+        "path": "Notes/计划.md",
+        "parent": {
+          "path": "Notes"
+        }
+      },
+      "type": "table",
+      "output": "```base\nfilters:\n  and:\n    - file.ext == \"md\"\n    - file.inFolder(\"Notes\")\nviews:\n  - type: table\n    name: 表格\n    order:\n      - file.name\n      - note.状态\n      - note.截止日期\n```"
+    },
+    {
+      "file": {
+        "path": "Notes/计划.md",
+        "parent": {
+          "path": "Notes"
+        }
+      },
+      "type": "cards",
+      "output": "```base\nfilters:\n  and:\n    - file.ext == \"md\"\n    - file.inFolder(\"Notes\")\nviews:\n  - type: cards\n    name: 画册\n    order:\n      - file.name\n      - note.状态\n      - note.截止日期\n    image: note.封面\n```"
+    },
+    {
+      "file": {
+        "path": "Notes/计划.md",
+        "parent": {
+          "path": "Notes"
+        }
+      },
+      "type": "kanban",
+      "output": "```base\nfilters:\n  and:\n    - file.ext == \"md\"\n    - file.inFolder(\"Notes\")\nviews:\n  - type: kanban\n    name: 看板\n    order:\n      - file.name\n      - note.状态\n      - note.截止日期\n    groupBy:\n      property: note.状态\n      direction: ASC\n```"
+    },
+    {
+      "file": {
+        "path": "Notes/计划.md",
+        "parent": {
+          "path": "Notes"
+        }
+      },
+      "type": "list",
+      "output": "```base\nfilters:\n  and:\n    - file.ext == \"md\"\n    - file.inFolder(\"Notes\")\nviews:\n  - type: list\n    name: 列表\n    order:\n      - file.name\n      - note.状态\n      - note.截止日期\n```"
+    },
+    {
+      "file": {
+        "path": "计划.md",
+        "parent": {
+          "path": "/"
+        }
+      },
+      "type": "table",
+      "output": "```base\nfilters:\n  and:\n    - file.ext == \"md\"\nviews:\n  - type: table\n    name: 表格\n    order:\n      - file.name\n      - note.状态\n      - note.截止日期\n```"
+    },
+    {
+      "file": {
+        "path": "计划.md",
+        "parent": {
+          "path": "/"
+        }
+      },
+      "type": "cards",
+      "output": "```base\nfilters:\n  and:\n    - file.ext == \"md\"\nviews:\n  - type: cards\n    name: 画册\n    order:\n      - file.name\n      - note.状态\n      - note.截止日期\n    image: note.封面\n```"
+    },
+    {
+      "file": {
+        "path": "计划.md",
+        "parent": {
+          "path": "/"
+        }
+      },
+      "type": "kanban",
+      "output": "```base\nfilters:\n  and:\n    - file.ext == \"md\"\nviews:\n  - type: kanban\n    name: 看板\n    order:\n      - file.name\n      - note.状态\n      - note.截止日期\n    groupBy:\n      property: note.状态\n      direction: ASC\n```"
+    },
+    {
+      "file": {
+        "path": "计划.md",
+        "parent": {
+          "path": "/"
+        }
+      },
+      "type": "list",
+      "output": "```base\nfilters:\n  and:\n    - file.ext == \"md\"\nviews:\n  - type: list\n    name: 列表\n    order:\n      - file.name\n      - note.状态\n      - note.截止日期\n```"
+    }
+  ],
+  "dataview": [
+    {
+      "kind": "list",
+      "folder": "",
+      "output": "LIST\nSORT file.mtime DESC"
+    },
+    {
+      "kind": "table",
+      "folder": "",
+      "output": "TABLE 状态, 截止日期\nSORT file.mtime DESC"
+    },
+    {
+      "kind": "task",
+      "folder": "",
+      "output": "TASK\nWHERE !completed\nSORT file.name ASC"
+    },
+    {
+      "kind": "calendar",
+      "folder": "",
+      "output": "CALENDAR file.cday\n"
+    },
+    {
+      "kind": "stats",
+      "folder": "",
+      "output": "TABLE length(rows) AS \"笔记数量\"\nGROUP BY file.folder AS \"目录\""
+    },
+    {
+      "kind": "list",
+      "folder": "项目/\"demo\"",
+      "output": "LIST\nFROM \"项目/\\\"demo\\\"\"\nSORT file.mtime DESC"
+    },
+    {
+      "kind": "table",
+      "folder": "项目/\"demo\"",
+      "output": "TABLE 状态, 截止日期\nFROM \"项目/\\\"demo\\\"\"\nSORT file.mtime DESC"
+    },
+    {
+      "kind": "task",
+      "folder": "项目/\"demo\"",
+      "output": "TASK\nFROM \"项目/\\\"demo\\\"\"\nWHERE !completed\nSORT file.name ASC"
+    },
+    {
+      "kind": "calendar",
+      "folder": "项目/\"demo\"",
+      "output": "CALENDAR file.cday\nFROM \"项目/\\\"demo\\\"\"\n"
+    },
+    {
+      "kind": "stats",
+      "folder": "项目/\"demo\"",
+      "output": "TABLE length(rows) AS \"笔记数量\"\nFROM \"项目/\\\"demo\\\"\"\nGROUP BY file.folder AS \"目录\""
+    }
+  ],
+  "controls": [
+    {
+      "input": "text",
+      "values": {
+        "key": "备注"
+      },
+      "output": "`INPUT[text:备注]`"
+    },
+    {
+      "input": "number",
+      "values": {
+        "key": "数量"
+      },
+      "output": "`INPUT[number:数量]`"
+    },
+    {
+      "input": "toggle",
+      "values": {
+        "key": "完成"
+      },
+      "output": "`INPUT[toggle:完成]`"
+    },
+    {
+      "input": "inlineSelect",
+      "values": {
+        "key": "状态",
+        "options": "待办,进行中,完成"
+      },
+      "output": "`INPUT[inlineSelect(option(待办), option(进行中), option(完成)):状态]`"
+    },
+    {
+      "input": "slider",
+      "values": {
+        "key": "进度",
+        "min": "0",
+        "max": "100"
+      },
+      "output": "`INPUT[slider(minValue(0), maxValue(100)):进度]`"
+    },
+    {
+      "input": "datePicker",
+      "values": {
+        "key": "日期"
+      },
+      "output": "`INPUT[datePicker:日期]`"
+    }
+  ]
+}
