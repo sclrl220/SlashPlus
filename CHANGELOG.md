@@ -1,6 +1,10 @@
 # Changelog
 
-## Unreleased
+## 0.1.0 - 2026-12-28
+
+First GitHub release of SlashPlus. Version numbering restarts at 0.1.0; the 1.x entries below are inherited from the upstream-based development history.
+
+- Credit the upstream open-source project [InkSlash](https://github.com/JeffShanCha/inkslash) by [JeffShanCha](https://github.com/JeffShanCha) in both READMEs and the MIT license notice.
 
 - Add Lucide icon suggestions while typing in the editor: a colon followed by letters such as `:car` opens a popup list ranked by exact name, word prefix, prefix, word start, substring and subsequence match, with icon previews, category hints and Enter to insert the `:name:` shortcode. Add a **Suggest Lucide icons while typing** setting (on by default); suggestions stay out of code, math and frontmatter, and times, paths and URLs do not trigger them.
 
