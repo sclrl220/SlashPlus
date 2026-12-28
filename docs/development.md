@@ -51,9 +51,13 @@ No development server is required. Rebuild and reload the plugin after source ed
 
 ## Screenshots
 
-The PNGs in `docs/images` were captured from the actual Obsidian 1.13.7 application on macOS, in the default light theme and a separate demo vault. They show SlashPlus and native Bases/Mermaid rendering. All project names and people are fictional; authored notes are in `examples/demo-vault`.
+The ten PNGs referenced by the READMEs were captured on Windows desktop with Obsidian 1.9.14, using the default theme in a light appearance. They come from a scratch note named `demo` in the author's working vault, not from `examples/demo-vault`. That vault has personal CSS snippets and fonts enabled, so typography and spacing differ slightly from a stock installation. The captures show only plugin menus, pickers and that scratch note; no vault name, file path or private note content is visible.
 
-Open `项目仪表盘.md` in Reading view with Bases enabled. If prompted, allow Mermaid in the trusted test vault. Set `截止日期` to the Date property type for date formatting in Bases.
+Other enabled plugins (Calendar, Copilot, Nutstore Sync) contribute commands to the command list, which is why third-party entries such as Copilot appear in `slash-menu.png`. SlashPlus only lists and runs them.
+
+`project-dashboard.png` is the one remaining capture from the upstream macOS demo vault (Obsidian 1.13.7). It still shows the old `InkSlash Demo` vault name and the `欢迎使用墨令` note, so neither README references it any more; the file is kept for history.
+
+To reproduce a Bases/Mermaid view, open `项目仪表盘.md` from `examples/demo-vault` in Reading view with Bases enabled. If prompted, allow Mermaid in the trusted test vault. Set `截止日期` to the Date property type for date formatting in Bases. All project names and people in the demo vault are fictional.
 
 ## Migrating from the local feishu-slash-cn version
 

@@ -1,6 +1,6 @@
 # SlashPlus 1.1.0 verification
 
-Checked on macOS with Obsidian 1.13.7 in an isolated demo vault. Author: sclrl220.
+Historical record of the 1.1.0 release checks, run on macOS with Obsidian 1.13.7 in an isolated demo vault. Author: sclrl220. The platform and version below describe that verification run only; the screenshots currently in `docs/images` were re-captured later on Windows and are not from this run.
 
 | Check | Result |
 | --- | --- |
@@ -17,7 +17,7 @@ Checked on macOS with Obsidian 1.13.7 in an isolated demo vault. Author: sclrl22
 | Window layout | At 400 × 600, both pickers stay within the viewport and have zero horizontal overflow; callout content scrolls vertically |
 | Cleanup | Modal tracking and popout observers return to their expected counts after closing |
 
-`docs/images/slash-menu.png`, `all-commands.png` and `callout-icons.png` are actual application captures. Other screenshots from 1.0.0 still illustrate the unchanged Bases and Mermaid features.
+At the time of this run, `docs/images/slash-menu.png`, `all-commands.png` and `callout-icons.png` were macOS application captures, and the remaining 1.0.0 screenshots illustrated the unchanged Bases and Mermaid features. Those files have since been replaced: the ten screenshots referenced by the READMEs are now Windows captures taken with Obsidian 1.9.14, and `project-dashboard.png` is the only surviving macOS image (it still shows upstream `InkSlash Demo` branding and is no longer referenced). See [development notes](development.md#screenshots) for the current capture environment.
 
 CI skips the Mermaid-engine test when Obsidian is not installed. Mobile devices and every optional third-party integration have not been tested. The internal command bridge requires rechecking against future Obsidian changes; see [development notes](development.md).
 
